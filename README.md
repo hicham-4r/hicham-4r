@@ -1,4 +1,4 @@
-﻿# Hi, I'm Hicham 👋
+# Hi, I'm Hicham 👋
 
 ### Informatics & Systems Management Engineering Student at ESITH, Morocco 🇲🇦
 
@@ -51,6 +51,7 @@ That distinction represents the type of engineering work I want to continue expl
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![Java](https://img.shields.io/badge/Java-Learning-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
@@ -559,6 +560,7 @@ I am currently strengthening my knowledge in:
 
 ### Software Engineering
 
+- Java
 - Software Architecture
 - Backend architecture
 - API design
@@ -726,10 +728,6 @@ My goal is to become capable of designing not only models or individual applicat
 ---
 
 ## 📊 GitHub Stats
-
-![Hicham's GitHub Stats](https://github-readme-stats.vercel.app/api?username=hicham-4r&show_icons=true&hide_border=true&theme=github_dark)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=hicham-4r&layout=compact&hide_border=true&theme=github_dark)
 
 ![GitHub Streak](https://streak-stats.demolab.com?user=hicham-4r&theme=github-dark-blue&hide_border=true)
 
