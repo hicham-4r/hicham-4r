@@ -10,7 +10,6 @@ I enjoy turning ideas and AI models into complete applications using APIs, datab
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Hicham%20Boutayeb-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hicham-boutayeb-67517a216)
 [![Email](https://img.shields.io/badge/Email-hichamboutayeb90%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hichamboutayeb90@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-hicham--4r-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/hicham-4r)
 
 ---
 
@@ -105,7 +104,6 @@ My engineering program combines **Computer Science, Software Engineering, Artifi
 
 ## 📚 Currently Learning
 
-![Java](https://img.shields.io/badge/Java-Learning-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
 ![Deep Learning](https://img.shields.io/badge/Deep%20Learning-Learning-FF6F00?style=flat-square)
 ![MLOps](https://img.shields.io/badge/MLOps-Learning-326CE5?style=flat-square)
 ![Cloud](https://img.shields.io/badge/Cloud%20Computing-Learning-4285F4?style=flat-square)
@@ -125,7 +123,6 @@ My engineering program combines **Computer Science, Software Engineering, Artifi
 
 [![Email](https://img.shields.io/badge/Email-hichamboutayeb90%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hichamboutayeb90@gmail.com)
 
-[![GitHub](https://img.shields.io/badge/GitHub-hicham--4r-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/hicham-4r)
 
 ---
 
